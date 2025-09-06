@@ -3,12 +3,12 @@
 Fighter hero = new Fighter();
 hero.Nama = "Alucard";
 hero.Health = 100;
-hero.Level = 1;
+hero.Level = 4;
 
 Fighter hero2 = new Fighter();
 hero2.Nama = "Balmond";
 hero2.Health = 80;
-hero.Level = 2;
+hero2.Level = 9;
 
 Console.WriteLine("DAFTAR HERO");
 Console.WriteLine($"Nama: {hero.Nama}, Health: {hero.Health}, Level: {hero.Level}");
