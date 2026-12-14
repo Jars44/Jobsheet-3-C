@@ -1,7 +1,7 @@
 # Keamanan
 
-Repo ini adalah repo tugas sekolah (coursework), bukan proyek produksi.
+Repo ini berisi tugas sekolah, bukan proyek produksi.
 
-- Jangan membuka issue publik yang berisi secrets, credentials, atau detail eksploitasi.
-- Laporkan kerentanan secara privat kepada pemilik repo melalui profil GitHub.
-- Hanya branch default yang didukung.
+- Jangan menuliskan secret, credential, atau detail cara mengeksploitasi di issue publik.
+- Laporkan kerentanan secara pribadi kepada pemilik repo melalui profil GitHub.
+- Hanya branch utama repo ini yang didukung.

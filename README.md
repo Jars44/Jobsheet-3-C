@@ -2,27 +2,25 @@
 
 > **Repo Tugas Sekolah**
 >
-> Repo ini berisi pekerjaan tugas sekolah dan dikelola terutama untuk keperluan coursework/pembelajaran, bukan untuk penggunaan produksi.
+> Repo ini dibuat untuk keperluan tugas sekolah dan dikelola terutama untuk coursework/pembelajaran, bukan untuk penggunaan produksi.
 
 ## Deskripsi
 
-Program konsol C# (.NET 8) untuk tugas Jobsheet 3. Program ini mendemonstrasikan
-class `Fighter` pada namespace `PBO`: dua objek fighter dibuat, ditampilkan
-daftar atributnya, lalu saling menyerang dan menyembuhkan diri.
+Program konsol C# (.NET 8) ini dibuat untuk mengerjakan tugas Jobsheet 3.
+Di dalamnya terdapat class `Fighter` pada namespace `PBO`. Program membuat
+dua objek fighter, menampilkan data keduanya, lalu menjalankan serangan dan
+penyembuhan sebelum mencetak `Health` terakhir mereka.
 
 ## Isi Proyek
 
-- `Fighter.cs` — class `Fighter` (namespace `PBO`) dengan field `Nama`,
-  `Health`, dan `Level`, serta method `Attack(Fighter)` dan `Heal()`.
-- `Program.cs` — entry point program. Membuat dua objek `Fighter`
-  (`Alucard` dan `Balmond`), mencetak daftar hero, menjalankan pengujian
-  method `Attack`/`Heal`, lalu mencetak health terkini kedua fighter.
-- `Joobsheet 3 C#.csproj` — konfigurasi proyek .NET 8 (`OutputType` Exe).
-- `Joobsheet 3 C#.sln` — solution file Visual Studio/.NET.
+- `Fighter.cs`: berisi class `Fighter` pada namespace `PBO`, dengan field `Nama`, `Health`, dan `Level`, serta method `Attack(Fighter)` dan `Heal()`.
+- `Program.cs`: file utama yang dijalankan pertama kali, membuat dua objek `Fighter` (`Alucard` dan `Balmond`), mencetak daftar hero, mencoba method `Attack` dan `Heal`, lalu mencetak `Health` terkini kedua fighter.
+- `Joobsheet 3 C#.csproj`: konfigurasi proyek .NET 8 dengan `OutputType` Exe.
+- `Joobsheet 3 C#.sln`: file solution untuk dibuka di Visual Studio atau alat .NET lain.
 
 ## Struktur Proyek
 
-```
+```text
 .
 ├── .github/
 │   └── PULL_REQUEST_TEMPLATE.md
@@ -41,15 +39,15 @@ daftar atributnya, lalu saling menyerang dan menyembuhkan diri.
 
 ## Cara Menjalankan
 
-Persyaratan: .NET SDK 8.
+Prasyarat: .NET SDK 8.
 
 ```bash
 dotnet build
 dotnet run
 ```
 
-Jalankan perintah di atas dari root repo.
+Jalankan kedua perintah itu dari folder utama repo.
 
 ## Lisensi
 
-Proyek ini dilisensikan di bawah [MIT License](LICENSE).
+Lisensi proyek ini adalah MIT. Baca berkas [LICENSE](LICENSE) untuk isi lengkapnya.

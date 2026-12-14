@@ -1,8 +1,8 @@
 # Panduan Kontribusi
 
-Repo ini adalah repo tugas sekolah yang dikelola pemiliknya untuk coursework. Fork dan pull request (PR) tetap diterima, tetapi maintainer dapat menutup perubahan yang di luar scope tugas.
+Pemilik repo mengelola repo ini sebagai tugas sekolah. Fork dan pull request (PR) boleh dibuat, tetapi perubahan yang tidak sesuai dengan tugas dapat ditutup oleh pemilik repo.
 
-- Jaga perubahan tetap kecil dan sesuai scope tugas/job sheet.
-- Jalankan langkah build atau test yang sudah ada di repo sebelum membuat PR.
+- Buat perubahan yang kecil saja dan langsung sesuai dengan tugas yang sedang dikerjakan.
+- Jalankan build atau test yang sudah tersedia di repo sebelum membuka PR.
 - Tulis pesan commit yang jelas.
-- Jangan pernah commit secrets, credentials, token, atau data sensitif.
+- Jangan pernah memasukkan secret, credential, token, atau data sensitif ke dalam commit.
